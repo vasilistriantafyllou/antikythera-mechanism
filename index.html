@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Antikythera Mechanism</title>
+<meta name="description" content="A working, 3D-printable reconstruction of the Antikythera Mechanism. Set to today's sky.">
+<meta property="og:title" content="Antikythera Mechanism">
+<meta property="og:description" content="Lost for 2,000 years. Running again. A working, 3D-printable reconstruction.">
+<meta property="og:image" content="landing/card_explore.webp">
+<style>
+@font-face { font-family: "HN"; src: url("explore/assets/Font_HelveticaNeue/latin.woff2") format("woff2"); font-display: swap; }
+:root { --bg: #2b2b2b; --panel: rgba(0,0,0,.35); --text: #fff; --muted: #bfbfbf; --accent: rgb(201,162,39); }
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--text); font-family: "HN", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+a { color: inherit; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 28px; }
+.hero { min-height: 92vh; display: grid; grid-template-columns: 1.1fr .9fr; align-items: center; gap: 40px; padding: 56px 0 24px; }
+h1 { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; font-style: italic; font-weight: 400; font-size: clamp(44px, 6.4vw, 84px); line-height: 1.02; margin: 0 0 18px; }
+.slogan { color: var(--accent); font-family: "Iowan Old Style", Palatino, Georgia, serif; font-style: italic; font-size: clamp(20px, 2.2vw, 26px); margin: 0 0 22px; }
+.lead { color: var(--muted); font-size: 18px; line-height: 1.55; max-width: 34em; margin: 0 0 30px; }
+.buttons { display: flex; flex-wrap: wrap; gap: 12px; }
+.btn { display: inline-block; padding: 13px 24px; border-radius: 999px; border: 1px solid var(--text); text-decoration: none; font-size: 16px; transition: opacity .2s; }
+.btn:hover { opacity: .8; }
+.btn.filled { background: var(--text); color: #1e1e1e; }
+.hero img { width: 100%; max-height: 82vh; object-fit: contain; filter: drop-shadow(0 30px 40px rgba(0,0,0,.45)); }
+.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; padding: 24px 0 64px; }
+.card { display: grid; grid-template-rows: 300px auto; background: var(--panel); border-radius: 18px; overflow: hidden; text-decoration: none; transition: transform .25s; }
+.card:hover { transform: translateY(-4px); }
+.card .pic { background: #333 center / cover no-repeat; }
+.card .pic.contain { background-size: contain; background-color: #333; }
+.card .txt { padding: 22px 24px 26px; }
+.card h2 { font-size: 24px; font-weight: 500; margin: 0 0 8px; }
+.card p { color: var(--muted); margin: 0 0 14px; line-height: 1.5; }
+.card .go { color: var(--accent); font-size: 15px; }
+.facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; padding: 8px 0 64px; border-top: 1px solid rgba(255,255,255,.12); }
+.facts div { padding-top: 26px; }
+.facts h3 { font-size: 15px; font-weight: 500; color: var(--accent); margin: 0 0 8px; letter-spacing: .02em; }
+.facts p { color: var(--muted); margin: 0; line-height: 1.5; }
+footer { color: var(--muted); font-size: 14px; padding: 28px 0 40px; border-top: 1px solid rgba(255,255,255,.12); }
+@media (max-width: 820px) {
+  .hero { grid-template-columns: 1fr; min-height: 0; padding-top: 36px; }
+  .hero img { max-height: 56vh; order: -1; }
+  .cards, .facts { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <h1>Antikythera Mechanism</h1>
+      <p class="slogan">Set to today's sky</p>
+      <p class="lead">Lost for 2,000 years. Running again. A working reconstruction of the ancient Greek astronomical computer, printed in PLA and built like a model kit. Turn the crank and the Sun, the Moon and its phase move on the dials, and in the Planetary edition the five planets too.</p>
+      <nav class="buttons">
+        <a class="btn filled" href="build/">See how it's built</a>
+        <a class="btn" href="explore/">Explore in 3D</a>
+      </nav>
+    </div>
+    <img src="landing/hero_box.webp" alt="The printed mechanism in its wooden case, door open, bronze dial and gears">
+  </section>
+
+  <section class="cards">
+    <a class="card" href="build/">
+      <div class="pic contain" style="background-image:url(landing/card_build.webp)"></div>
+      <div class="txt">
+        <h2>See how it's built</h2>
+        <p>Scroll through the build, from the sprue sheets to the finished box: the Moon's gears, the back dials, the planets.</p>
+        <span class="go">Scroll the story →</span>
+      </div>
+    </a>
+    <a class="card" href="explore/">
+      <div class="pic" style="background-image:url(landing/card_explore.webp)"></div>
+      <div class="txt">
+        <h2>Explore in 3D</h2>
+        <p>Every step of the assembly, part by part. Set any date and watch the dials turn to that day's sky.</p>
+        <span class="go">Open the interactive viewer →</span>
+      </div>
+    </a>
+  </section>
+
+  <section class="facts">
+    <div><h3>Two editions</h3><p>Solar and Lunar, and Planetary with the five planets of the Freeth 2021 reconstruction.</p></div>
+    <div><h3>No glue</h3><p>Every part prints flat on numbered sprue sheets. Each joint snaps or is held by a pin cut from filament.</p></div>
+    <div><h3>Three plate sets</h3><p>Dials and inscriptions in ancient Greek, English or modern Greek.</p></div>
+  </section>
+
+  <footer>3D-printable reconstruction by Vasilis Triantafyllou.</footer>
+</main>
+</body>
+</html>
